@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://asanojun0828-rgb.github.io/kurashi-plus-home/sitemap.xml
